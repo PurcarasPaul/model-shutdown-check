@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://model-shutdown-check.pages.dev/">
+<meta name="referrer" content="no-referrer">
+<title>Which OpenAI model does my app use? Check before 14 January 2027</title>
+<meta name="description" content="LangChain, LlamaIndex, Mem0, CrewAI, Spring AI and others pick an OpenAI model when you name none. Paste a package file, config or error to see which one, when it stops and what to change.">
+<style>
+:root{--bg:#f3f5fa;--card:#fff;--ink:#17203a;--soft:#566080;--line:#d5dbea;--act:#2a45c9;--dead:#ad1f2d;--deadbg:#fdeef0;--soon:#8a4b00;--soonbg:#fff4e0;--ok:#1d6748;--okbg:#e9f6ef;--code:#e9edf7}
+@media (prefers-color-scheme:dark){:root{--bg:#10162a;--card:#19213a;--ink:#e8ecf8;--soft:#a5afcc;--line:#303b5c;--act:#9db0ff;--dead:#ff9aa4;--deadbg:#3a1c28;--soon:#ffc271;--soonbg:#38290f;--ok:#86dcb4;--okbg:#14332a;--code:#28324f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI",sans-serif}
+main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.08;letter-spacing:-.025em;margin:48px 0 14px;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:56px 0 10px}
+p{margin:0 0 14px}.lead{font-size:19px;color:var(--soft);max-width:60ch}
+a{color:var(--act);text-underline-offset:3px}
+code,textarea,pre{font-family:ui-monospace,Consolas,Menlo,monospace}
+code{background:var(--code);padding:1px 6px;border-radius:5px;font-size:.88em;overflow-wrap:anywhere}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:26px 0 0}
+label[for=in]{font-weight:650;display:block;margin-bottom:8px}
+textarea{width:100%;height:170px;resize:vertical;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:12px;font-size:14px;line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button,.file{font:inherit;font-size:15px;min-height:44px;padding:9px 14px;border-radius:9px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center}
+button:hover,.file:hover{border-color:var(--act)}
+:focus-visible,.file:focus-within{outline:3px solid var(--act);outline-offset:2px}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.safe{font-size:15px;color:var(--soft);margin:12px 0 0}
+.res{border-radius:14px;padding:18px;margin-top:14px;background:var(--card);border:1px solid var(--line)}
+.res h3{margin:0 0 6px;font-size:20px;line-height:1.3}.res p{margin:0 0 10px}.res p:last-child{margin:0}
+.opt{border-radius:10px;padding:12px 14px;margin-top:10px;background:var(--bg)}
+.dead{background:var(--deadbg)}.dying{background:var(--soonbg)}.fine{background:var(--okbg)}
+.opt b{display:block}.dead b{color:var(--dead)}.dying b{color:var(--soon)}.fine b{color:var(--ok)}
+pre{margin:8px 0;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.fix{display:flex;gap:8px;align-items:flex-start}.fix pre{flex:1;min-width:0}.fix button{margin-top:8px}
+.src{font-size:14px;color:var(--soft)}
+.warn{background:var(--deadbg);color:var(--dead);font-weight:600}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);font-weight:400}
+thead th{font-size:14px;color:var(--soft)}tbody th{font-weight:600}
+th small{display:block;font-weight:400;color:var(--soft);font-size:13px;overflow-wrap:anywhere}
+td code{display:inline-block;margin:0 0 3px;white-space:nowrap}
+@media (max-width:600px){thead{position:absolute;opacity:0;pointer-events:none}tr,tbody th,td{display:block}tr{padding:12px 0;border-bottom:1px solid var(--line)}tbody th,td{padding:2px 0;border:0}td code{white-space:normal}td:nth-child(3)::before{content:"OpenAI suggests: ";color:var(--soft)}.libs td:nth-child(2)::before{content:"Picks: ";color:var(--soft)}.libs td:nth-child(3)::before{content:"Switch-off: "}}
+footer{color:var(--soft);font-size:14px;margin-top:56px;padding-bottom:48px}
+</style>
+</head>
+<body>
+<main>
+<h1>Which OpenAI model is your app really using?</h1>
+<p class="lead">If your code never names a model, a library chose one for you. Some of those are already switched off. gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini stop on 14 January 2027.</p>
+
+<section class="tool" aria-label="Checker">
+  <label for="in">Paste a package file, a config or an error message</label>
+  <textarea id="in" spellcheck="false" autocomplete="off" placeholder="package.json, package-lock.json, requirements.txt, uv.lock, pom.xml, .env, code, or the error you got"></textarea>
+  <div class="row">
+    <label class="file">Open a file<input type="file" id="file"></label>
+    <button type="button" data-ex="0">Try a package file</button>
+    <button type="button" data-ex="1">Try an error</button>
+    <button type="button" id="clear">Clear</button>
+  </div>
+  <p class="safe">Your text stays in this browser tab. We only count page opens and checks, never what you paste. Still, take out API keys and passwords first.</p>
+</section>
+<div id="out" aria-live="polite"></div>
+
+<h2>What the newest releases pick for you</h2>
+<p>This is the chat model each library uses when you name none. Read from the published source code on <!--READ-->. Each model links to the exact line.</p>
+<div class="scroll"><table class="libs"><thead><tr><th>Library</th><th>Picks</th><th>OpenAI switch-off</th></tr></thead><tbody><!--LIBS--></tbody></table></div>
+
+<h2>Dates still to come</h2>
+<p>Copied from <a href="https://developers.openai.com/api/docs/deprecations" rel="noreferrer">OpenAI's own list</a> on <!--READ-->. This is about the API, not ChatGPT.</p>
+<div class="scroll"><table><thead><tr><th>Stops on</th><th>Model</th><th>OpenAI suggests</th></tr></thead><tbody><!--DATES--></tbody></table></div>
+
+<h2>Before you change the name</h2>
+<p><b>Test one real request.</b> The new models refuse some old settings. GPT-6 models reject <code>temperature</code> unless reasoning effort is <code>none</code>, and some need a different API for tools. OpenAI lists the details in its <a href="https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra#migration-quickstart" rel="noreferrer">migration guide</a>. An old library version may send those settings by itself.</p>
+<p><b>On Azure, the dates differ.</b> Use <a href="https://learn.microsoft.com/azure/ai-services/openai/concepts/model-retirements" rel="noreferrer">Microsoft's list</a>.</p>
+<p><b>What this page can't see.</b> It knows <!--COUNT--> libraries and only their default chat model, not voice, image or embedding defaults. It can't see a model set in a dashboard, in another file or in your hosting settings. We read the first and last release of each version line and every change we found between them, not every single release. If something isn't in the table, the answer is "unknown".</p>
+</main>
+<footer>
+<p>Can't change it yourself? <a href="https://github.com/PurcarasPaul/model-shutdown-check">Open an issue</a> and say what your app is built with.</p>
+<p>Not affiliated with OpenAI or the libraries named here. Table read on <!--READ--> from <a href="https://developers.openai.com/api/docs/deprecations" rel="noreferrer">OpenAI's deprecations page</a>.</p>
+</footer>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+/*CHECK*/
+const data = JSON.parse(document.getElementById('data').textContent), $ = id => document.getElementById(id);
+const now = new Date(), today = new Date(now - now.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const nice = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const examples = ['{\n  "dependencies": {\n    "@langchain/openai": "^1.8.0",\n    "@openai/agents": "0.8.5",\n    "express": "^5.1.0"\n  }\n}',
+  "openai.NotFoundError: Error code: 404 - {'error': {'message': 'The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations', 'code': 'model_not_found'}}"];
+function h(tag, props, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k != null && k !== false)); return e; }
+const link = (href, text) => h('a', { href, rel: 'noreferrer', target: '_blank' }, text);
+const kind = s => s.state === 'dead' ? 'dead' : s.state === 'dying' ? 'dying' : 'fine';
+const verdict = s => s.state === 'dead' ? `Switched off on ${nice(s.date)}. Requests fail.`
+  : s.state === 'dying' ? `Stops on ${nice(s.date)}, in ${s.days} ${s.days === 1 ? 'day' : 'days'}.`
+  : `No switch-off date on OpenAI's list when we read it on ${nice(data.read)}.`;
+function fix(text) {
+  const b = h('button', { type: 'button' }, 'Copy');
+  b.onclick = async () => { try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch { b.textContent = 'Select it by hand'; } };
+  return h('div', { className: 'fix' }, h('pre', {}, text), b);
+}
+function show() {
+  const text = $('in').value, out = $('out'); out.replaceChildren();
+  if (!text.trim()) return;
+  const r = check(text, data, today), add = (cls, ...kids) => out.append(h('section', { className: 'res ' + cls }, ...kids));
+  if (r.key) add('warn', 'This looks like it contains an API key. It was not sent anywhere, but remove it from the box.');
+  if (Date.parse(today) - Date.parse(data.read) > 14 * 864e5) add('', `Our table is from ${nice(data.read)}. Check dates against `, link(data.page, "OpenAI's list"), '.');
+  for (const l of r.libs) {
+    const one = l.exact && l.options.length === 1;
+    add('', h('h3', {}, `${l.name} ${l.version}`),
+      l.why ? h('p', {}, 'Unknown. ' + l.why) : h('p', {}, one ? 'If your code never names a model, this version picks:' : l.options.length === 1 ? 'If your code never names a model, the versions we read in this range all pick:' : 'If your code never names a model, the answer depends on the installed version:'),
+      l.partial && h('p', {}, `Versions before ${l.partial}: unknown.`),
+      ...l.options.map(o => h('div', { className: 'opt ' + kind(o.status) },
+        h('b', {}, o.status.id), !one && h('span', {}, `Versions ${o.from} to ${o.to}${o.newest ? ' (newest)' : ''}. `), verdict(o.status),
+        o.fix && h('p', { style: 'margin:10px 0 0' }, `Change ${l.call} to:`), o.fix && fix(o.fix),
+        o.fix && l.env && h('p', {}, 'Or set this environment variable: ', h('code', {}, `${l.env}=${o.status.to}`)),
+        h('p', { className: 'src' }, 'Sources: ', link(o.src, "the library's code"), ', ', link(o.status.src, "OpenAI's list")))));
+  }
+  for (const s of r.models) {
+    const lines = s.lines.map(l => l.n);
+    add('', h('h3', {}, s.id), h('div', { className: 'opt ' + kind(s) }, h('b', {}, verdict(s)),
+      `Found on line ${lines.join(', ')}.`,
+      s.to && !/model_not_found|has been deprecated/.test(text) ? h('div', {}, `Line ${lines[0]} becomes:`, fix(s.lines[0].now)) : s.to && h('p', { style: 'margin:10px 0 0' }, 'Use this name instead: ', h('code', {}, s.to), '. Look for the old one in your code and settings. If it is nowhere, a library picked it: paste your package file here.'),
+      s.state !== 'listed-nowhere' && !s.to && h('p', {}, "OpenAI names no direct replacement."),
+      h('p', { className: 'src' }, 'Source: ', link(s.src, "OpenAI's list"))));
+  }
+  for (const n of r.notes) add('', n);
+  if (!r.libs.length && !r.models.length && !r.notes.length) add('', h('h3', {}, 'Unknown'), h('p', {}, `We found no OpenAI model name and none of the ${data.libs.length} libraries we know: ${data.libs.map(l => l.label).join(', ')}.`));
+  if (r.azure) add('', 'You mention Azure. Azure has its own dates: ', link('https://learn.microsoft.com/azure/ai-services/openai/concepts/model-retirements', "Microsoft's list"), '.');
+}
+// One word a time, "open" or "check" (first check of a visit). Only on the real site.
+const count = word => location.hostname === 'model-shutdown-check.pages.dev' && fetch('/n', { method: 'POST', body: word }).catch(() => {});
+let checked = false;
+function own() { show(); if (!checked && $('in').value.trim()) { checked = true; count('check'); } }
+count('open');
+$('in').addEventListener('input', own);
+$('clear').onclick = () => { $('in').value = ''; show(); $('in').focus(); };
+document.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => { $('in').value = examples[b.dataset.ex]; show(); });
+$('file').onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  if (f.size > 2e7) { $('out').replaceChildren(h('section', { className: 'res' }, 'That file is over 20 MB. Paste the part that lists your packages.')); return; }
+  $('in').value = await f.text(); own(); e.target.value = '';
+};
+</script>
+</body>
+</html>

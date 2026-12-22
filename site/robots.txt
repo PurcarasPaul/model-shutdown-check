@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://model-shutdown-check.pages.dev/sitemap.xml

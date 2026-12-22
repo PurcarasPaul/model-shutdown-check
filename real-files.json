@@ -1,0 +1,48 @@
+{
+ "https://raw.githubusercontent.com/bracesproul/gen-ui/e2847f528a8fcd39f4c529bd35ba5e839b6db86b/package.json": [
+  "@langchain/openai ^0.2.5 -> gpt-3.5-turbo"
+ ],
+ "https://raw.githubusercontent.com/emarco177/dandi/7047abd7aa8c98afd9efa536b65df66f7b0ab101/package-lock.json": [
+  "@langchain/openai 0.3.0 -> gpt-3.5-turbo"
+ ],
+ "https://raw.githubusercontent.com/skygazer42/GustoBot/fa1c89d3daf123ade3c1f8bdd6625deea2ab5643/requirements.txt": [
+  "langchain-openai ==1.7.4 -> gpt-3.5-turbo"
+ ],
+ "https://raw.githubusercontent.com/svpino/livekit-assistant/00bd075c5d4586a12a24df462a16ceaf0bdb8f6a/requirements.txt": [
+  "livekit-plugins-openai ~=0.7 -> gpt-4o"
+ ],
+ "https://raw.githubusercontent.com/scaleapi/scale-agentex/f797c02f63e1e81d404b0dd1cc51be4d4ab41db1/uv.lock": [
+  "openai-agents 0.4.2 -> gpt-4.1"
+ ],
+ "https://raw.githubusercontent.com/kingsidharth/podcaster_crew/162b9aee981fbe5ffbb8d50b1ffe84d0f0b4f6e7/pyproject.toml": [
+  "crewai >=0.175.0,<1.0.0 -> gpt-4o-mini"
+ ],
+ "https://raw.githubusercontent.com/marcushellberg/practical-ai-in-java/82f21508ae3b40ba219507020dee5f342f737da4/pom.xml": [
+  "spring-ai pre-release -> unknown"
+ ],
+ "https://raw.githubusercontent.com/patterns-ai-core/ecommerce-ai-assistant-demo/855ff32067a539c71e62a595c4b72d1942d3d405/Gemfile.lock": [
+  "langchainrb 0.19.0 -> gpt-4o-mini"
+ ],
+ "https://raw.githubusercontent.com/ishayoyo/excel-mcp/0dfe4442f6d837f009f2e10abfa2d9d3d6035e60/.env.example": [
+  "line 12: gpt-4o-mini"
+ ],
+ "https://raw.githubusercontent.com/lavague-ai/LaVague/9024bb832c40291cd012916757f27ef60469b22d/lavague-core/poetry.lock": [
+  "llama-index-llms-openai 0.1.19 -> gpt-3.5-turbo"
+ ],
+ "https://raw.githubusercontent.com/hatchet-dev/hatchet/d6d799222364018578a2e392638b507e2bdb8a9c/sdks/typescript/pnpm-lock.yaml": [
+  "@openai/agents 0.14.2 -> gpt-5.4-mini"
+ ],
+ "https://raw.githubusercontent.com/mem0ai/mem0/01e71093f862b7a76d83384433f7be3a955da06e/examples/multimodal-demo/package.json": [
+  "mem0ai 2.1.2 -> gpt-4o-mini"
+ ],
+ "https://raw.githubusercontent.com/kousen/spring-and-spring-boot/307a8114ef699a834bb9c1ad7cab53907395f885/springai/build.gradle": [
+  "spring-ai 2.0.0 -> gpt-5-mini"
+ ],
+ "https://raw.githubusercontent.com/intelligencedev/manifold/3bc55992c5adefde33b139b04e8f332639222963/config.yaml.example": [
+  "line 125: gpt-5-nano",
+  "line 163: gpt-5-mini",
+  "line 457: gpt-4o-mini",
+  "line 579: gpt-4o-mini-tts",
+  "line 589: gpt-4o-mini-transcribe"
+ ]
+}

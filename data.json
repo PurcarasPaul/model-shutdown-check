@@ -1,0 +1,1855 @@
+{
+ "read": "2026-12-22",
+ "page": "https://developers.openai.com/api/docs/deprecations",
+ "models": {
+  "tts-1": {
+   "date": "2027-01-06",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-text-to-speech-models"
+  },
+  "tts-1-hd": {
+   "date": "2027-01-06",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-text-to-speech-models"
+  },
+  "gpt-4o-mini-tts": {
+   "date": "2027-01-06",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-text-to-speech-models"
+  },
+  "gpt-4o-mini-tts-2025-03-20": {
+   "date": "2027-01-06",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-text-to-speech-models"
+  },
+  "gpt-4o-mini-tts-2025-12-15": {
+   "date": "2027-01-06",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-text-to-speech-models"
+  },
+  "gpt-4o": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4o-2024-08-06": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4o-2024-11-20": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4o-mini": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4o-mini-2024-07-18": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4.1": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4.1-2025-04-14": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4.1-mini": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-4.1-mini-2025-04-14": {
+   "date": "2027-01-14",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations"
+  },
+  "gpt-realtime": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-realtime-2025-08-28": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-audio": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-audio-2025-08-28": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-4o-audio": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-4o-realtime": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-realtime-mini": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-realtime-mini-2025-12-15": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-audio-mini": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-audio-mini-2025-12-15": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-4o-mini-realtime": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-4o-mini-audio": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-4o-mini-transcribe-2025-03-20": {
+   "date": "2027-01-20",
+   "to": [
+    "gpt-4o-mini-transcribe-2025-12-15"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-07-20-legacy-audio-realtime-and-transcription-models"
+  },
+  "gpt-5.5-cyber-preview": {
+   "date": "2027-02-01",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-11-05-gpt-55-cyber"
+  },
+  "gpt-image-2": {
+   "date": "2027-02-10",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-11-10-gpt-image-2"
+  },
+  "gpt-image-2-2026-04-21": {
+   "date": "2027-02-10",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-11-10-gpt-image-2"
+  },
+  "whisper-1": {
+   "date": "2027-02-26",
+   "to": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-08-26-transcription-models"
+  },
+  "gpt-4o-transcribe": {
+   "date": "2027-02-26",
+   "to": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-08-26-transcription-models"
+  },
+  "gpt-4o-mini-transcribe": {
+   "date": "2027-02-26",
+   "to": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-08-26-transcription-models"
+  },
+  "gpt-4o-mini-transcribe-2025-12-15": {
+   "date": "2027-02-26",
+   "to": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-08-26-transcription-models"
+  },
+  "gpt-4o-transcribe-diarize": {
+   "date": "2027-02-26",
+   "to": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-08-26-transcription-models"
+  },
+  "gpt-5.3-codex": {
+   "date": "2027-04-01",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano"
+  },
+  "gpt-5.4-nano": {
+   "date": "2027-04-01",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano"
+  },
+  "gpt-5.4-nano-2026-03-17": {
+   "date": "2027-04-01",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano"
+  },
+  "gpt-5.1": {
+   "date": "2027-04-01",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano"
+  },
+  "gpt-5.1-2025-11-13": {
+   "date": "2027-04-01",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano"
+  },
+  "gpt-realtime-2": {
+   "date": "2027-06-01",
+   "to": [
+    "gpt-realtime-2.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-12-01-gpt-realtime-2"
+  },
+  "gpt-live-1": {
+   "date": "2027-06-01",
+   "to": [
+    "gpt-live-1.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-12-01-gpt-live-1"
+  },
+  "gpt-5": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-2025-08-07": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-mini": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.1-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-mini-2025-08-07": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.1-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-nano": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-nano-2025-08-07": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-pro": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-5-pro-2025-10-06": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "o3": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "o3-2025-04-16": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "o3-pro": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "o3-pro-2025-06-10": {
+   "date": "2026-12-11",
+   "to": [
+    "gpt-6.2-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations"
+  },
+  "gpt-image-1-mini": {
+   "date": "2026-12-01",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-02-gpt-image-model-deprecations"
+  },
+  "gpt-image-1.5": {
+   "date": "2026-12-01",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-02-gpt-image-model-deprecations"
+  },
+  "gpt-image-1.5-2025-12-16": {
+   "date": "2026-12-01",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-02-gpt-image-model-deprecations"
+  },
+  "chatgpt-image-latest": {
+   "date": "2026-12-01",
+   "to": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-06-02-gpt-image-model-deprecations"
+  },
+  "gpt-3.5-turbo-0125": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-3.5-turbo": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-3.5-turbo-completions": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-0613": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-0613-completions": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-completions": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-1106-preview": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-turbo": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-turbo-2024-04-09": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4-turbo-completions": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4.1-nano": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4.1-nano-2025-04-14": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-luna"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-4o-2024-05-13": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-image-1": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-image-2.5-sunburst",
+    "gpt-image-2.5-flare"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o1-2024-12-17": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o1": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o1-pro-2025-03-19": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o1-pro": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o3-mini-2025-01-31": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o3-mini": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "ft-o4-mini-2025-04-16": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o4-mini-2025-04-16": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "o4-mini": {
+   "date": "2026-10-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots"
+  },
+  "gpt-5.4-cyber": {
+   "date": "2026-10-01",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-09-11-gpt-54-cyber"
+  },
+  "gpt-3.5-turbo-instruct": {
+   "date": "2026-09-28",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots"
+  },
+  "babbage-002": {
+   "date": "2026-09-28",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots"
+  },
+  "davinci-002": {
+   "date": "2026-09-28",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots"
+  },
+  "gpt-3.5-turbo-1106": {
+   "date": "2026-09-28",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots"
+  },
+  "sora-2": {
+   "date": "2026-09-24",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+  },
+  "sora-2-pro": {
+   "date": "2026-09-24",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+  },
+  "sora-2-2025-10-06": {
+   "date": "2026-09-24",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+  },
+  "sora-2-2025-12-08": {
+   "date": "2026-09-24",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+  },
+  "sora-2-pro-2025-10-06": {
+   "date": "2026-09-24",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+  },
+  "gpt-5.2-chat-latest": {
+   "date": "2026-08-10",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-05-08-gpt-52-chat-latest-and-gpt-53-chat-latest-model-snapshots"
+  },
+  "gpt-5.3-chat-latest": {
+   "date": "2026-08-10",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-05-08-gpt-52-chat-latest-and-gpt-53-chat-latest-model-snapshots"
+  },
+  "computer-use-preview-2025-03-11": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "computer-use-preview": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-4o-mini-search-preview-2025-03-11": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-4o-search-preview-2025-03-11": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5-chat-latest": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5-codex": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5.1-chat-latest": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5.1-codex": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5.1-codex-max": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5.1-codex-mini": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-terra"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-audio-mini-2025-10-06": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-realtime-mini-2025-10-06": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "o3-deep-research-2025-06-26": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "o3-deep-research": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "o4-mini-deep-research-2025-06-26": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "o4-mini-deep-research": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "gpt-5.2-codex": {
+   "date": "2026-07-23",
+   "to": [
+    "gpt-5.6-sol"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"
+  },
+  "dall-e-2": {
+   "date": "2026-05-12",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-11-14-dalle-model-snapshots"
+  },
+  "dall-e-3": {
+   "date": "2026-05-12",
+   "to": [],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-11-14-dalle-model-snapshots"
+  },
+  "gpt-4o-realtime-preview": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-realtime-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4o-realtime-preview-2025-06-03": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-realtime-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4o-realtime-preview-2024-12-17": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-realtime-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4o-mini-realtime-preview": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-realtime-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4o-audio-preview": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4o-mini-audio-preview": {
+   "date": "2026-05-07",
+   "to": [
+    "gpt-audio-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-15-gpt-4o-realtime-preview-models"
+  },
+  "gpt-4-0314": {
+   "date": "2026-03-26",
+   "to": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots-march-2026-shutdown"
+  },
+  "gpt-4-0125-preview": {
+   "date": "2026-03-26",
+   "to": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots-march-2026-shutdown"
+  },
+  "gpt-4-turbo-preview": {
+   "date": "2026-03-26",
+   "to": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots-march-2026-shutdown"
+  },
+  "gpt-4-turbo-preview-completions": {
+   "date": "2026-03-26",
+   "to": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots-march-2026-shutdown"
+  },
+  "chatgpt-4o-latest": {
+   "date": "2026-02-17",
+   "to": [
+    "gpt-5.1-chat-latest"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-11-18-chatgpt-4o-latest-snapshot"
+  },
+  "codex-mini-latest": {
+   "date": "2026-02-12",
+   "to": [
+    "gpt-5-codex-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-11-17-codex-mini-latest-model-snapshot"
+  },
+  "text-moderation-007": {
+   "date": "2025-10-27",
+   "to": [
+    "omni-moderation"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-28-text-moderation"
+  },
+  "text-moderation-stable": {
+   "date": "2025-10-27",
+   "to": [
+    "omni-moderation"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-28-text-moderation"
+  },
+  "text-moderation-latest": {
+   "date": "2025-10-27",
+   "to": [
+    "omni-moderation"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-28-text-moderation"
+  },
+  "o1-mini": {
+   "date": "2025-10-27",
+   "to": [
+    "o4-mini"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-28-text-moderation"
+  },
+  "gpt-4o-realtime-preview-2024-10-01": {
+   "date": "2025-10-10",
+   "to": [
+    "gpt-realtime-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-06-10-gpt-4o-realtime-preview-2024-10-01"
+  },
+  "gpt-4o-audio-preview-2024-10-01": {
+   "date": "2025-10-10",
+   "to": [
+    "gpt-audio-1.5"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-06-10-gpt-4o-audio-preview-2024-10-01"
+  },
+  "o1-preview": {
+   "date": "2025-07-28",
+   "to": [
+    "o3"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-28-o1-preview-and-o1-mini"
+  },
+  "gpt-4.5-preview": {
+   "date": "2025-07-14",
+   "to": [
+    "gpt-4.1"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2025-04-14-gpt-45-preview"
+  },
+  "gpt-4-32k": {
+   "date": "2025-06-06",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2024-06-06-gpt-4-32k-and-vision-preview-models"
+  },
+  "gpt-4-32k-0613": {
+   "date": "2025-06-06",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2024-06-06-gpt-4-32k-and-vision-preview-models"
+  },
+  "gpt-4-32k-0314": {
+   "date": "2025-06-06",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2024-06-06-gpt-4-32k-and-vision-preview-models"
+  },
+  "gpt-4-vision-preview": {
+   "date": "2024-12-06",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2024-10-02-assistants-api-beta-v1"
+  },
+  "gpt-4-1106-vision-preview": {
+   "date": "2024-12-06",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2024-10-02-assistants-api-beta-v1"
+  },
+  "gpt-3.5-turbo-0613": {
+   "date": "2024-09-13",
+   "to": [
+    "gpt-3.5-turbo"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-11-06-chat-model-updates"
+  },
+  "gpt-3.5-turbo-16k-0613": {
+   "date": "2024-09-13",
+   "to": [
+    "gpt-3.5-turbo"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-11-06-chat-model-updates"
+  },
+  "gpt-3.5-turbo-0301": {
+   "date": "2024-09-13",
+   "to": [
+    "gpt-3.5-turbo"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-11-06-chat-model-updates"
+  },
+  "text-ada-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "text-babbage-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "text-curie-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "text-davinci-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "text-davinci-002": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "text-davinci-003": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-07-06-gpt-and-embeddings"
+  },
+  "ada": {
+   "date": "2024-01-04",
+   "to": [
+    "babbage-002"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#base-gpt-models"
+  },
+  "babbage": {
+   "date": "2024-01-04",
+   "to": [
+    "babbage-002"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#base-gpt-models"
+  },
+  "curie": {
+   "date": "2024-01-04",
+   "to": [
+    "davinci-002"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#base-gpt-models"
+  },
+  "davinci": {
+   "date": "2024-01-04",
+   "to": [
+    "davinci-002"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#base-gpt-models"
+  },
+  "code-davinci-002": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#base-gpt-models"
+  },
+  "text-davinci-edit-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#edit-models--endpoint"
+  },
+  "code-davinci-edit-001": {
+   "date": "2024-01-04",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#edit-models--endpoint"
+  },
+  "text-similarity-ada-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-ada-doc-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-ada-query-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "code-search-ada-code-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "code-search-ada-text-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-similarity-babbage-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-babbage-doc-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-babbage-query-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "code-search-babbage-code-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "code-search-babbage-text-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-similarity-curie-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-curie-doc-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-curie-query-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-similarity-davinci-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-davinci-doc-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "text-search-davinci-query-001": {
+   "date": "2024-01-04",
+   "to": [
+    "text-embedding-3-small"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#first-generation-text-embedding-models"
+  },
+  "code-davinci-001": {
+   "date": "2023-03-23",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-03-20-codex-models"
+  },
+  "code-cushman-002": {
+   "date": "2023-03-23",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-03-20-codex-models"
+  },
+  "code-cushman-001": {
+   "date": "2023-03-23",
+   "to": [
+    "gpt-4o"
+   ],
+   "src": "https://developers.openai.com/api/docs/deprecations#2023-03-20-codex-models"
+  }
+ },
+ "libs": [
+  {
+   "id": "langchain-openai",
+   "label": "LangChain for Python",
+   "names": [
+    "langchain-openai"
+   ],
+   "call": "ChatOpenAI()",
+   "fix": [
+    [
+     "0",
+     "ChatOpenAI(model=\"NEW\")"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "1.8.11",
+   "rows": [
+    {
+     "from": "0.1.6",
+     "to": "1.8.11",
+     "model": "gpt-3.5-turbo",
+     "src": "https://github.com/langchain-ai/langchain/blob/langchain-openai==1.8.11/libs/partners/openai/langchain_openai/chat_models/base.py#L846"
+    }
+   ]
+  },
+  {
+   "id": "@langchain/openai",
+   "label": "LangChain for JavaScript",
+   "names": [
+    "@langchain/openai"
+   ],
+   "call": "new ChatOpenAI()",
+   "fix": [
+    [
+     "0",
+     "new ChatOpenAI({ model: \"NEW\" })"
+    ]
+   ],
+   "env": null,
+   "eco": "js",
+   "latest": "1.9.1",
+   "rows": [
+    {
+     "from": "0.0.27",
+     "to": "1.9.1",
+     "model": "gpt-3.5-turbo",
+     "src": "https://unpkg.com/@langchain/openai@1.9.1/dist/chat_models/base.js#L37"
+    }
+   ]
+  },
+  {
+   "id": "llama-index-llms-openai",
+   "label": "LlamaIndex for Python",
+   "names": [
+    "llama-index-llms-openai"
+   ],
+   "call": "OpenAI()",
+   "fix": [
+    [
+     "0",
+     "Settings.llm = OpenAI(model=\"NEW\")"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "0.9.1",
+   "rows": [
+    {
+     "from": "0.1.0",
+     "to": "0.9.1",
+     "model": "gpt-3.5-turbo",
+     "src": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/llama-index-integrations/llms/llama-index-llms-openai/llama_index/llms/openai/base.py#L99"
+    }
+   ]
+  },
+  {
+   "id": "mem0ai-py",
+   "label": "Mem0 for Python",
+   "names": [
+    "mem0ai"
+   ],
+   "call": "Memory()",
+   "fix": [
+    [
+     "0",
+     "Memory.from_config({\"llm\": {\"provider\": \"openai\", \"config\": {\"model\": \"NEW\"}}})"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "2.2.1",
+   "rows": [
+    {
+     "from": "0.1.36",
+     "to": "0.1.118",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/mem0ai/mem0/blob/v0.1.118/mem0/llms/openai.py#L38"
+    },
+    {
+     "from": "1.0.0",
+     "to": "1.0.11",
+     "model": "gpt-4.1-nano-2025-04-14",
+     "src": "https://github.com/mem0ai/mem0/blob/v1.0.11/mem0/llms/openai.py#L39"
+    },
+    {
+     "from": "2.0.0",
+     "to": "2.2.1",
+     "model": "gpt-5-mini",
+     "src": "https://github.com/mem0ai/mem0/blob/v2.2.1/mem0/llms/openai.py#L40"
+    }
+   ]
+  },
+  {
+   "id": "mem0ai-js",
+   "label": "Mem0 for JavaScript",
+   "names": [
+    "mem0ai"
+   ],
+   "call": "new Memory()",
+   "fix": [
+    [
+     "0",
+     "new Memory({ llm: { provider: \"openai\", config: { model: \"NEW\" } } })"
+    ]
+   ],
+   "env": null,
+   "eco": "js",
+   "latest": "3.3.1",
+   "rows": [
+    {
+     "from": "2.0.0",
+     "to": "2.1.0",
+     "model": "gpt-4-turbo-preview",
+     "src": "https://unpkg.com/mem0ai@2.1.0/dist/oss/index.js#L124"
+    },
+    {
+     "from": "2.1.2",
+     "to": "2.1.38",
+     "model": "gpt-4o-mini",
+     "src": "https://unpkg.com/mem0ai@2.1.38/dist/oss/index.js#L203"
+    },
+    {
+     "from": "2.2.0",
+     "to": "2.4.6",
+     "model": "gpt-4.1-nano-2025-04-14",
+     "src": "https://unpkg.com/mem0ai@2.4.6/dist/oss/index.js#L279"
+    },
+    {
+     "from": "3.0.0",
+     "to": "3.3.1",
+     "model": "gpt-5-mini",
+     "src": "https://unpkg.com/mem0ai@3.3.1/dist/oss/index.js#L549"
+    }
+   ]
+  },
+  {
+   "id": "crewai",
+   "label": "CrewAI",
+   "names": [
+    "crewai"
+   ],
+   "call": "Agent()",
+   "fix": [
+    [
+     "0",
+     "Agent(..., llm=\"NEW\")"
+    ]
+   ],
+   "env": "MODEL",
+   "eco": "py",
+   "latest": "1.15.54",
+   "rows": [
+    {
+     "from": "0.98.0",
+     "to": "0.100.0",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/crewAIInc/crewAI/blob/0.100.0/src/crewai/cli/constants.py#L257"
+    },
+    {
+     "from": "0.102.0",
+     "to": "1.1.0",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/crewAIInc/crewAI/blob/1.1.0/lib/crewai/src/crewai/cli/constants.py#L325"
+    },
+    {
+     "from": "1.2.0",
+     "to": "1.15.36",
+     "model": "gpt-4.1-mini",
+     "src": "https://github.com/crewAIInc/crewAI/blob/1.15.36/lib/crewai/src/crewai/constants.py#L355"
+    },
+    {
+     "from": "1.15.38",
+     "to": "1.15.54",
+     "model": "gpt-6-luna",
+     "src": "https://github.com/crewAIInc/crewAI/blob/1.15.54/lib/crewai/src/crewai/constants.py#L355"
+    }
+   ]
+  },
+  {
+   "id": "haystack-ai",
+   "label": "Haystack",
+   "names": [
+    "haystack-ai"
+   ],
+   "call": "OpenAIChatGenerator()",
+   "fix": [
+    [
+     "0",
+     "OpenAIChatGenerator(model=\"NEW\")"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "3.6.0",
+   "rows": [
+    {
+     "from": "2.0.0",
+     "to": "2.5.1",
+     "model": "gpt-3.5-turbo",
+     "src": "https://github.com/deepset-ai/haystack/blob/v2.5.1/haystack/components/generators/chat/openai.py#L70"
+    },
+    {
+     "from": "2.6.0",
+     "to": "2.20.0",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/deepset-ai/haystack/blob/v2.20.0/haystack/components/generators/chat/openai.py#L99"
+    },
+    {
+     "from": "2.21.0",
+     "to": "3.4.1",
+     "model": "gpt-5-mini",
+     "src": "https://github.com/deepset-ai/haystack/blob/v3.4.1/haystack/components/generators/chat/openai.py#L124"
+    },
+    {
+     "from": "3.5.0",
+     "to": "3.6.0",
+     "model": "gpt-5.6-terra",
+     "src": "https://github.com/deepset-ai/haystack/blob/v3.6.0/haystack/components/generators/chat/openai.py#L137"
+    }
+   ]
+  },
+  {
+   "id": "openai-agents-py",
+   "label": "OpenAI Agents SDK for Python",
+   "names": [
+    "openai-agents"
+   ],
+   "call": "Agent()",
+   "fix": [
+    [
+     "0",
+     "Agent(..., model=\"NEW\")"
+    ]
+   ],
+   "env": "OPENAI_DEFAULT_MODEL",
+   "eco": "py",
+   "latest": "0.29.0",
+   "rows": [
+    {
+     "from": "0.0.1",
+     "to": "0.2.6",
+     "model": "gpt-4o",
+     "src": "https://github.com/openai/openai-agents-python/blob/v0.2.6/src/agents/models/openai_provider.py#L11"
+    },
+    {
+     "from": "0.2.9",
+     "to": "0.15.3",
+     "model": "gpt-4.1",
+     "src": "https://github.com/openai/openai-agents-python/blob/v0.15.3/src/agents/models/default_models.py#L99"
+    },
+    {
+     "from": "0.16.0",
+     "to": "0.19.4",
+     "model": "gpt-5.4-mini",
+     "src": "https://github.com/openai/openai-agents-python/blob/v0.19.4/src/agents/models/default_models.py#L103"
+    },
+    {
+     "from": "0.20.0",
+     "to": "0.29.0",
+     "model": "gpt-5.6-luna",
+     "src": "https://github.com/openai/openai-agents-python/blob/v0.29.0/src/agents/models/default_models.py#L71"
+    }
+   ]
+  },
+  {
+   "id": "openai-agents-js",
+   "label": "OpenAI Agents SDK for JavaScript",
+   "names": [
+    "@openai/agents",
+    "@openai/agents-core",
+    "@openai/agents-openai"
+   ],
+   "call": "new Agent()",
+   "fix": [
+    [
+     "0",
+     "new Agent({ ..., model: \"NEW\" })"
+    ]
+   ],
+   "env": "OPENAI_DEFAULT_MODEL",
+   "eco": "js",
+   "latest": "0.25.0",
+   "rows": [
+    {
+     "from": "0.0.1",
+     "to": "0.9.1",
+     "model": "gpt-4.1",
+     "src": "https://github.com/openai/openai-agents-js/blob/v0.9.1/packages/agents-core/src/defaultModel.ts#L70"
+    },
+    {
+     "from": "0.10.0",
+     "to": "0.14.3",
+     "model": "gpt-5.4-mini",
+     "src": "https://github.com/openai/openai-agents-js/blob/v0.14.3/packages/agents-core/src/defaultModel.ts#L75"
+    },
+    {
+     "from": "0.15.0",
+     "to": "0.25.0",
+     "model": "gpt-5.6-luna",
+     "src": "https://github.com/openai/openai-agents-js/blob/v0.25.0/packages/agents-core/src/defaultModel.ts#L95"
+    }
+   ]
+  },
+  {
+   "id": "agno",
+   "label": "Agno",
+   "names": [
+    "agno"
+   ],
+   "call": "Agent()",
+   "fix": [
+    [
+     "0",
+     "Agent(model=OpenAIChat(id=\"NEW\"))"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "3.3.5",
+   "rows": [
+    {
+     "from": "0.1.7",
+     "to": "1.4.7",
+     "model": "gpt-4o",
+     "src": "https://github.com/agno-agi/agno/blob/v1.4.7/libs/agno/agno/agent/agent.py#L530"
+    },
+    {
+     "from": "1.5.2",
+     "to": "1.8.2",
+     "model": "gpt-4o",
+     "src": "https://github.com/agno-agi/agno/blob/v1.8.2/libs/agno/agno/agent/agent.py#L632"
+    },
+    {
+     "from": "2.0.0",
+     "to": "2.5.17",
+     "model": "gpt-4o",
+     "src": "https://github.com/agno-agi/agno/blob/v2.5.17/libs/agno/agno/agent/_init.py#L78"
+    },
+    {
+     "from": "2.6.0",
+     "to": "3.3.5",
+     "model": "gpt-5.4",
+     "src": "https://github.com/agno-agi/agno/blob/v3.3.5/libs/agno/agno/agent/_init.py#L111"
+    }
+   ]
+  },
+  {
+   "id": "graphiti-core",
+   "label": "Graphiti",
+   "names": [
+    "graphiti-core"
+   ],
+   "call": "OpenAIClient()",
+   "fix": [
+    [
+     "0",
+     "OpenAIClient(config=LLMConfig(model=\"NEW\", small_model=\"NEW\"))"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "1.0.1",
+   "rows": [
+    {
+     "from": "0.1.0",
+     "to": "0.3.3",
+     "model": "gpt-4o-2024-08-06",
+     "src": "https://github.com/getzep/graphiti/blob/v0.3.3/graphiti_core/llm_client/openai_client.py#L32"
+    },
+    {
+     "from": "0.3.5",
+     "to": "0.9.6",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/getzep/graphiti/blob/v0.9.6/graphiti_core/llm_client/openai_client.py#L33"
+    },
+    {
+     "from": "0.10.0",
+     "to": "0.18.9",
+     "model": "gpt-4.1-mini",
+     "src": "https://github.com/getzep/graphiti/blob/v0.18.9/graphiti_core/llm_client/openai_base_client.py#L34"
+    },
+    {
+     "from": "0.19.0",
+     "to": "0.24.3",
+     "model": "gpt-5-mini",
+     "src": "https://github.com/getzep/graphiti/blob/v0.24.3/graphiti_core/llm_client/openai_base_client.py#L34"
+    },
+    {
+     "from": "0.25.0",
+     "to": "0.29.1",
+     "model": "gpt-4.1-mini",
+     "src": "https://github.com/getzep/graphiti/blob/v0.29.1/graphiti_core/llm_client/openai_base_client.py#L34"
+    },
+    {
+     "from": "0.29.3",
+     "to": "0.29.3",
+     "model": "gpt-5.5",
+     "src": "https://github.com/getzep/graphiti/blob/v0.29.3/graphiti_core/llm_client/openai_base_client.py#L34"
+    },
+    {
+     "from": "0.30.2",
+     "to": "0.30.2",
+     "model": "gpt-5.5",
+     "src": "https://github.com/getzep/graphiti/blob/v0.30.2/graphiti_core/llm_client/openai_base_client.py#L34"
+    },
+    {
+     "from": "0.31.1",
+     "to": "1.0.1",
+     "model": "gpt-6-luna",
+     "src": "https://github.com/getzep/graphiti/blob/v1.0.1/graphiti_core/llm_client/openai_base_client.py#L35"
+    }
+   ]
+  },
+  {
+   "id": "pipecat-ai",
+   "label": "Pipecat",
+   "names": [
+    "pipecat-ai"
+   ],
+   "call": "OpenAILLMService()",
+   "fix": [
+    [
+     "0",
+     "OpenAILLMService(..., model=\"NEW\")"
+    ],
+    [
+     "0.0.105",
+     "OpenAILLMService(..., settings=OpenAILLMService.Settings(model=\"NEW\"))"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "1.19.0",
+   "rows": [
+    {
+     "from": "0.0.62",
+     "to": "0.0.62",
+     "model": "gpt-4o",
+     "src": "https://github.com/pipecat-ai/pipecat/blob/v0.0.62/src/pipecat/services/openai/llm.py#L41"
+    },
+    {
+     "from": "0.0.64",
+     "to": "1.19.0",
+     "model": "gpt-4.1",
+     "src": "https://github.com/pipecat-ai/pipecat/blob/v1.19.0/src/pipecat/services/openai/llm.py#L56"
+    }
+   ]
+  },
+  {
+   "id": "livekit-plugins-openai",
+   "label": "LiveKit Agents for Python",
+   "names": [
+    "livekit-plugins-openai"
+   ],
+   "call": "openai.LLM()",
+   "fix": [
+    [
+     "0",
+     "openai.LLM(model=\"NEW\")"
+    ]
+   ],
+   "env": null,
+   "eco": "py",
+   "latest": "1.9.6",
+   "rows": [
+    {
+     "from": "0.8.0",
+     "to": "0.12.4",
+     "model": "gpt-4o",
+     "src": "https://github.com/livekit/agents/blob/livekit-agents@0.12.4/livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py#L71"
+    },
+    {
+     "from": "1.0.21",
+     "to": "1.2.4",
+     "model": "gpt-4o",
+     "src": "https://github.com/livekit/agents/blob/livekit-agents@1.2.4/livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py#L78"
+    },
+    {
+     "from": "1.2.6",
+     "to": "1.3.12",
+     "model": "gpt-4.1",
+     "src": "https://github.com/livekit/agents/blob/livekit-agents@1.3.12/livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py#L91"
+    },
+    {
+     "from": "1.4.3",
+     "to": "1.5.16",
+     "model": "gpt-4.1",
+     "src": "https://github.com/livekit/agents/blob/livekit-agents@1.5.16/livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py#L92"
+    },
+    {
+     "from": "1.6.0",
+     "to": "1.9.6",
+     "model": "gpt-4.1",
+     "src": "https://github.com/livekit/agents/blob/livekit-agents@1.9.6/livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py#L103"
+    }
+   ]
+  },
+  {
+   "id": "@livekit/agents-plugin-openai",
+   "label": "LiveKit Agents for JavaScript",
+   "names": [
+    "@livekit/agents-plugin-openai"
+   ],
+   "call": "new openai.LLM()",
+   "fix": [
+    [
+     "0",
+     "new openai.LLM({ model: \"NEW\" })"
+    ]
+   ],
+   "env": null,
+   "eco": "js",
+   "latest": "2.0.0",
+   "rows": [
+    {
+     "from": "0.7.0",
+     "to": "0.9.3",
+     "model": "gpt-4o",
+     "src": "https://unpkg.com/@livekit/agents-plugin-openai@0.9.3/dist/llm.js#L6"
+    },
+    {
+     "from": "1.0.0",
+     "to": "2.0.0",
+     "model": "gpt-4.1",
+     "src": "https://unpkg.com/@livekit/agents-plugin-openai@2.0.0/dist/llm.js#L4"
+    }
+   ]
+  },
+  {
+   "id": "spring-ai",
+   "label": "Spring AI (Spring Boot starter)",
+   "names": [
+    "spring-ai-starter-model-openai",
+    "spring-ai-openai",
+    "spring-ai-bom"
+   ],
+   "call": "the auto-configured ChatClient",
+   "fix": [
+    [
+     "0",
+     "spring.ai.openai.chat.options.model=NEW"
+    ],
+    [
+     "2.0.0",
+     "spring.ai.openai.chat.model=NEW"
+    ]
+   ],
+   "env": null,
+   "eco": "jvm",
+   "latest": "2.1.1",
+   "rows": [
+    {
+     "from": "1.0.0",
+     "to": "1.1.8",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/spring-projects/spring-ai/blob/v1.1.8/auto-configurations/models/spring-ai-autoconfigure-model-openai/src/main/java/org/springframework/ai/model/openai/autoconfigure/OpenAiChatProperties.java#L28"
+    },
+    {
+     "from": "2.0.0",
+     "to": "2.0.2",
+     "model": "gpt-5-mini",
+     "src": "https://github.com/spring-projects/spring-ai/blob/v2.0.2/models/spring-ai-openai/src/main/java/org/springframework/ai/openai/OpenAiChatOptions.java#L61"
+    },
+    {
+     "from": "2.0.4",
+     "to": "2.0.4",
+     "model": "gpt-5.4-mini",
+     "src": "https://github.com/spring-projects/spring-ai/blob/v2.0.4/models/spring-ai-openai/src/main/java/org/springframework/ai/openai/OpenAiChatOptions.java#L61"
+    },
+    {
+     "from": "2.1.0",
+     "to": "2.1.0",
+     "model": "gpt-5-mini",
+     "src": "https://github.com/spring-projects/spring-ai/blob/v2.1.0/models/spring-ai-openai/src/main/java/org/springframework/ai/openai/OpenAiChatOptions.java#L61"
+    },
+    {
+     "from": "2.1.1",
+     "to": "2.1.1",
+     "model": "gpt-5.4-mini",
+     "src": "https://github.com/spring-projects/spring-ai/blob/v2.1.1/models/spring-ai-openai/src/main/java/org/springframework/ai/openai/OpenAiChatOptions.java#L61"
+    }
+   ]
+  },
+  {
+   "id": "langchainrb",
+   "label": "Langchain.rb",
+   "names": [
+    "langchainrb"
+   ],
+   "call": "Langchain::LLM::OpenAI.new",
+   "fix": [
+    [
+     "0",
+     "Langchain::LLM::OpenAI.new(api_key: ..., default_options: { chat_completion_model_name: \"NEW\" })"
+    ],
+    [
+     "0.19.0",
+     "Langchain::LLM::OpenAI.new(api_key: ..., default_options: { chat_model: \"NEW\" })"
+    ]
+   ],
+   "env": null,
+   "eco": "rb",
+   "latest": "0.19.5",
+   "rows": [
+    {
+     "from": "0.4.0",
+     "to": "0.14.0",
+     "model": "gpt-3.5-turbo",
+     "src": "https://github.com/patterns-ai-core/langchainrb/blob/0.14.0/lib/langchain/llm/openai.rb#L19"
+    },
+    {
+     "from": "0.15.0",
+     "to": "0.19.5",
+     "model": "gpt-4o-mini",
+     "src": "https://github.com/patterns-ai-core/langchainrb/blob/0.19.5/lib/langchain/llm/openai.rb#L18"
+    }
+   ]
+  }
+ ]
+}
