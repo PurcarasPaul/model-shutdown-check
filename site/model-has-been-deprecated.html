@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://model-shutdown-check.pages.dev/model-has-been-deprecated">
+<meta name="referrer" content="no-referrer">
+<title>The model `gpt-4o` has been deprecated: fix the 404 model_not_found</title>
+<meta name="description" content="OpenAI switches off gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini in the API on 14 January 2027. What the error means and the line to change in OpenAI, LangChain, LlamaIndex, Vercel AI SDK, CrewAI and Spring AI.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The model `gpt-4o` has been deprecated: fix the 404 model_not_found">
+<meta property="og:description" content="Change the name to gpt-6-luna and set reasoning effort to none. The line for each library, with sources.">
+<meta property="og:url" content="https://model-shutdown-check.pages.dev/model-has-been-deprecated">
+<meta property="og:image" content="https://model-shutdown-check.pages.dev/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#f3f5fa;--card:#fff;--ink:#17203a;--soft:#566080;--line:#d5dbea;--act:#2a45c9;--dead:#ad1f2d;--deadbg:#fdeef0;--ok:#1d6748;--okbg:#e9f6ef;--code:#e9edf7}
+@media (prefers-color-scheme:dark){:root{--bg:#10162a;--card:#19213a;--ink:#e8ecf8;--soft:#a5afcc;--line:#303b5c;--act:#9db0ff;--dead:#ff9aa4;--deadbg:#3a1c28;--ok:#86dcb4;--okbg:#14332a;--code:#28324f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI",sans-serif}
+main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(25px,5vw,38px);line-height:1.15;letter-spacing:-.02em;margin:32px 0 12px;overflow-wrap:anywhere}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:48px 0 10px}
+h3{font-size:17px;margin:24px 0 0}
+p{margin:0 0 14px}
+a{color:var(--act);text-underline-offset:3px}
+code,pre{font-family:ui-monospace,Consolas,Menlo,monospace}
+code{background:var(--code);padding:1px 6px;border-radius:5px;font-size:.88em;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:9px;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+pre.old{background:var(--deadbg);color:var(--dead);border-color:transparent;text-decoration:line-through}
+pre.new{background:var(--okbg);color:var(--ok);border-color:transparent;font-weight:600}
+.fix{display:flex;gap:8px;align-items:flex-start}.fix pre{flex:1;min-width:0}
+button{font:inherit;font-size:15px;min-height:44px;margin-top:8px;padding:9px 14px;border-radius:9px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--act)}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.src{font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);font-weight:400}
+thead th{font-size:14px;color:var(--soft)}
+tbody th small{display:block;color:var(--soft);font-size:13px}
+@media (max-width:600px){.fix{display:block}.fix button{margin:0 0 8px}thead{position:absolute;opacity:0;pointer-events:none}tr,tbody th,td{display:block}tr{padding:12px 0;border-bottom:1px solid var(--line)}tbody th,td{padding:3px 0;border:0}td:nth-child(3)::before{content:"Price: "}}
+footer{color:var(--soft);font-size:14px;margin-top:48px;padding-bottom:48px}
+</style>
+</head>
+<body>
+<main>
+<h1>&ldquo;The model <code>gpt-4o</code> has been deprecated&rdquo;: what to change</h1>
+<p><b>This message means OpenAI switched the model off. Your key is not the cause, and trying again won't help.</b> Change the name and add one setting:</p>
+<pre class="old">model="gpt-4o"</pre>
+<div class="fix"><pre class="new">model="gpt-6-luna", reasoning_effort="none"</pre><button type="button">Copy</button></div>
+<p>The same goes for <code>gpt-4o-mini</code>, <code>gpt-4.1</code> and <code>gpt-4.1-mini</code>. All four stop in the API on <b>14 January 2027</b>, and <code>gpt-6-luna</code> is <a href="https://developers.openai.com/api/docs/deprecations#2026-10-14-gpt-4-series-model-deprecations" rel="noreferrer">OpenAI's replacement</a> for all of them.</p>
+<p><b>Why the extra setting?</b> The old models answer straight away. The new one thinks first unless you set <code>none</code>. While it thinks, it refuses <code>temperature</code> and <code>top_p</code>, and in Chat Completions also your tools. With <code>none</code>, all of these work.</p>
+<p><b>The old name isn't in your code?</b> Then a library picked it for you. <a href="/">Paste your package file here</a> to see which one.</p>
+
+<h2>The line for your library</h2>
+
+<h3>OpenAI for Python</h3>
+<div class="fix"><pre>client.chat.completions.create(
+    model="gpt-6-luna",
+    reasoning_effort="none",
+    messages=messages,
+)</pre><button type="button">Copy</button></div>
+<h3>OpenAI for JavaScript</h3>
+<div class="fix"><pre>await client.chat.completions.create({
+  model: "gpt-6-luna",
+  reasoning_effort: "none",
+  messages,
+});</pre><button type="button">Copy</button></div>
+<p>With the Responses API, write <code>reasoning: { effort: "none" }</code> instead (in Python <code>reasoning={"effort": "none"}</code>). If you set <code>max_tokens</code>, rename it to <code>max_completion_tokens</code>: some reasoning models refuse the old name. <span class="src">Sources: <a href="https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra#migration-quickstart" rel="noreferrer">migration guide</a>, <a href="https://developers.openai.com/api/docs/models/gpt-6-luna" rel="noreferrer">model page</a>, <a href="https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create" rel="noreferrer">API reference</a>.</span></p>
+
+<h3>LangChain for Python</h3>
+<div class="fix"><pre>ChatOpenAI(model="gpt-6-luna", reasoning_effort="none")</pre><button type="button">Copy</button></div>
+<p class="src"><a href="https://github.com/langchain-ai/langchain/blob/langchain-openai==1.8.11/libs/partners/openai/langchain_openai/chat_models/base.py#L991" rel="noreferrer">Code of langchain-openai 1.8.11</a></p>
+<h3>LangChain for JavaScript</h3>
+<div class="fix"><pre>new ChatOpenAI({ model: "gpt-6-luna", reasoning: { effort: "none" } })</pre><button type="button">Copy</button></div>
+<p class="src"><a href="https://unpkg.com/@langchain/openai@1.9.1/dist/chat_models/base.js#L263" rel="noreferrer">Code of @langchain/openai 1.9.1</a></p>
+<h3>LlamaIndex</h3>
+<div class="fix"><pre>Settings.llm = OpenAI(model="gpt-6-luna", reasoning_effort="none")</pre><button type="button">Copy</button></div>
+<p class="src">Update the package too. It only passes this setting on for models it has in its own list. <a href="https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/llama-index-integrations/llms/llama-index-llms-openai/llama_index/llms/openai/base.py#L481" rel="noreferrer">Code of llama-index-llms-openai 0.9.1</a></p>
+<h3>Vercel AI SDK</h3>
+<div class="fix"><pre>generateText({
+  model: openai("gpt-6-luna"),
+  providerOptions: { openai: { reasoningEffort: "none" } },
+  prompt,
+})</pre><button type="button">Copy</button></div>
+<p class="src">It drops <code>temperature</code> for GPT-6 models and warns you. <a href="https://ai-sdk.dev/providers/ai-sdk-providers/openai" rel="noreferrer">AI SDK documentation</a></p>
+<h3>CrewAI</h3>
+<div class="fix"><pre>LLM(model="openai/gpt-6-luna", reasoning_effort="none")</pre><button type="button">Copy</button></div>
+<p class="src"><a href="https://github.com/crewAIInc/crewAI/blob/1.15.54/lib/crewai/src/crewai/llms/providers/openai/completion.py#L403" rel="noreferrer">Code of crewai 1.15.54</a></p>
+<h3>Spring AI 2</h3>
+<div class="fix"><pre>spring.ai.openai.chat.model=gpt-6-luna
+spring.ai.openai.chat.reasoning-effort=none</pre><button type="button">Copy</button></div>
+<h3>Spring AI 1.1</h3>
+<div class="fix"><pre>spring.ai.openai.chat.options.model=gpt-6-luna
+spring.ai.openai.chat.options.reasoning-effort=none</pre><button type="button">Copy</button></div>
+<p class="src">Version 1.1 sends temperature 0.7 by itself, so don't leave out the second line. Code of <a href="https://github.com/spring-projects/spring-ai/blob/v2.1.1/auto-configurations/models/spring-ai-autoconfigure-model-openai/src/main/java/org/springframework/ai/model/openai/autoconfigure/OpenAiChatProperties.java#L91" rel="noreferrer">2.1.1</a> and <a href="https://github.com/spring-projects/spring-ai/blob/v1.1.0/auto-configurations/models/spring-ai-autoconfigure-model-openai/src/main/java/org/springframework/ai/model/openai/autoconfigure/OpenAiChatProperties.java#L32" rel="noreferrer">1.1.0</a></p>
+
+<h2>The full message for each model</h2>
+<p>It comes with status <code>404</code> and code <code>model_not_found</code>, and repeats the name your app sent.</p>
+<table><thead><tr><th>Model</th><th>Expected message from 14 January 2027</th><th>Price per million tokens, in / out</th></tr></thead><tbody>
+<tr><th scope="row"><code>gpt-4o</code><small>also gpt-4o-2024-08-06, gpt-4o-2024-11-20</small></th><td>The model `gpt-4o` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations</td><td>$2.50 / $10</td></tr>
+<tr><th scope="row"><code>gpt-4o-mini</code><small>also gpt-4o-mini-2024-07-18</small></th><td>The model `gpt-4o-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations</td><td>$0.15 / $0.60</td></tr>
+<tr><th scope="row"><code>gpt-4.1</code><small>also gpt-4.1-2025-04-14</small></th><td>The model `gpt-4.1` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations</td><td>$2 / $8</td></tr>
+<tr><th scope="row"><code>gpt-4.1-mini</code><small>also gpt-4.1-mini-2025-04-14</small></th><td>The model `gpt-4.1-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations</td><td>$0.40 / $1.60</td></tr>
+<tr><th scope="row"><code>gpt-6-luna</code></th><td>The replacement</td><td>$0.10 / $0.50</td></tr>
+</tbody></table>
+<p class="src" style="margin-top:12px">Where the wording comes from: OpenAI's documentation gives the code, not the sentence. The sentence is what its API answers for models already off, as in <a href="https://github.com/thakurajayL/quality-share/issues/516" rel="noreferrer">this public log for gpt-3.5-turbo</a>. On 24 December 2026 OpenAI had not switched these four off yet, so we filled in their names. Fine-tuned versions stop on the same day as the model they were built on.</p>
+
+<h2>A slightly different message?</h2>
+<h3>&ldquo;does not exist or you do not have access to it&rdquo;</h3>
+<p>Usually a typing mistake in the name, or a key from a project that may not use that model. Ask OpenAI what this key can use:</p>
+<div class="fix"><pre>curl https://api.openai.com/v1/models -H "Authorization: Bearer $OPENAI_API_KEY"</pre><button type="button">Copy</button></div>
+<p class="src">OpenAI <a href="https://developers.openai.com/api/docs/deprecations#migration-guidance" rel="noreferrer">warns</a> that <code>model_not_found</code> alone doesn't prove a model was retired. It has a <a href="https://developers.openai.com/api/docs/guides/rate-limits#model-availability" rel="noreferrer">checklist</a>.</p>
+<h3>&ldquo;Function tools with reasoning_effort are not supported&rdquo;</h3>
+<p>Your call sends tools while the model is set to think first, which is the default. Set reasoning effort to <code>none</code>, or move the call to the Responses API. <span class="src"><a href="https://github.com/crewAIInc/crewAI/blob/1.15.54/lib/crewai/src/crewai/llms/providers/openai/completion.py#L2180" rel="noreferrer">Wording quoted in CrewAI's code</a>, there for gpt-5.6-sol</span></p>
+<h3>On Azure</h3>
+<p>Azure keeps its own dates per model version, and most of these stop later there. Look yours up in <a href="https://learn.microsoft.com/azure/ai-services/openai/concepts/model-retirements" rel="noreferrer">Microsoft's list</a>.</p>
+
+<h2>Before you put it live</h2>
+<p>Send a few real requests and compare the answers with old ones you saved. It's a different model: cheaper, but it will not answer the same way. We read the code and the documentation for this page. We did not run these lines with a paid key.</p>
+</main>
+<footer>
+<p><b>Want it done for you?</b> We take this on as paid work, made to order: your app on a working model, with answers from before and after to compare. <a id="order" href="https://github.com/PurcarasPaul/model-shutdown-check/issues">Open an issue</a> and say what it's built with. You get a price first. Issues are public, so leave out keys and passwords.</p>
+<p>Dates, prices and settings read on 24 December 2026 in OpenAI's documentation (<a href="https://developers.openai.com/api/docs/deprecations" rel="noreferrer">deprecations</a>, <a href="https://developers.openai.com/api/docs/guides/error-codes" rel="noreferrer">error codes</a>) and in the libraries' own code. Not affiliated with OpenAI or the libraries named here. We count page opens, copies and clicks on the order link, without cookies.</p>
+</footer>
+<script>
+// One word per event to our own counter, only on the real site.
+const count = word => location.hostname === 'model-shutdown-check.pages.dev' && !navigator.webdriver && fetch('/n', { method: 'POST', body: word, keepalive: true }).catch(() => {});
+count(/\/\/([\w-]+\.)*(google|bing|duckduckgo|yahoo|ecosia|yandex|qwant)\./.test(document.referrer) ? 'error-search' : 'error');
+let copied = false;
+document.querySelectorAll('.fix button').forEach(b => b.onclick = async () => {
+  try { await navigator.clipboard.writeText(b.previousElementSibling.textContent); b.textContent = 'Copied'; } catch { b.textContent = 'Select it by hand'; }
+  if (!copied) { copied = true; count('error-copy'); }
+});
+document.getElementById('order').addEventListener('click', () => count('order'));
+</script>
+</body>
+</html>

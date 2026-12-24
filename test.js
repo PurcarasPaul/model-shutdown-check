@@ -37,6 +37,14 @@ const page = fs.readFileSync(path.join(__dirname, 'site/index.html'), 'utf8');
 assert.match(page, /default-src 'none'; connect-src 'self'/); assert(!/XMLHttpRequest|sendBeacon|localStorage|cookie|<img|src="http/.test(page));
 assert.equal(page.match(/\bfetch\(/g).length, 1); assert.match(page, /const count = word => .*body: word/); assert.deepEqual(page.match(/\bcount\([^)]*\)/g), ["count('check')", "count('open')"]);
 assert(!Object.keys(data.models).some(m => !/\d|^(ada|babbage|curie|davinci)$|^gpt-|latest|stable|computer-use/.test(m)), 'a name that is not a model');
+// the error page is written by hand: this fails when OpenAI's table no longer says what it says
+const errorPage = fs.readFileSync(path.join(__dirname, 'site/model-has-been-deprecated.html'), 'utf8');
+const stops = Object.keys(data.models).filter(m => data.models[m].date === '2027-01-14');
+assert.equal(stops.length, 9);
+for (const m of stops) { assert(errorPage.includes(m), m); assert.deepEqual(data.models[m].to, ['gpt-6-luna']); }
+for (const m of ['gpt-4o', 'gpt-4o-mini', 'gpt-4.1', 'gpt-4.1-mini']) assert.equal(run(`The model \`${m}\` has been deprecated`, '2027-01-14').models[0].state, 'dead');
+const words = fs.readFileSync(path.join(__dirname, 'functions/n.js'), 'utf8');
+for (const w of ['error', 'error-search', 'error-copy', 'order']) assert(errorPage.includes(`'${w}'`) && words.includes(`"${w}"`), w);
 console.log('offline checks passed');
 
 (async () => {

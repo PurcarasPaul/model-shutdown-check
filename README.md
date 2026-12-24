@@ -6,6 +6,8 @@ If your code never names a model, your library picked one for you. Some of those
 
 Paste a package file, a config or an error message. You get the model, its switch-off date and the line to change. Your text stays in the browser. The site counts page opens and checks, without cookies, and never sees what you paste.
 
+Already got `404 model_not_found`, "The model `gpt-4o` has been deprecated"? [The line to change, per library](https://model-shutdown-check.pages.dev/model-has-been-deprecated).
+
 ## In a terminal or in CI
 
 Needs Node.js, no packages to install.

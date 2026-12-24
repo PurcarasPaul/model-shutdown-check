@@ -1,5 +1,5 @@
-// Counts events per day. Stores a date, one of these two words and a number; nothing about who it was or what was pasted.
-const WORDS = ["open", "check"];
+// Counts events per day. Stores a date, one of these words and a number; nothing about who it was or what was pasted.
+const WORDS = ["open", "check", "error", "error-search", "error-copy", "order"];
 export async function onRequestPost({request, env}) {
   const word = (await request.text()).slice(0, 20), here = new URL(request.url).origin;
   if (env.DB && WORDS.includes(word) && request.headers.get("origin") === here)

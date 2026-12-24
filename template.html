@@ -8,6 +8,13 @@
 <meta name="referrer" content="no-referrer">
 <title>Which OpenAI model does my app use? Check before 14 January 2027</title>
 <meta name="description" content="LangChain, LlamaIndex, Mem0, CrewAI, Spring AI and others pick an OpenAI model when you name none. Paste a package file, config or error to see which one, when it stops and what to change.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which OpenAI model does my app use? Check before 14 January 2027">
+<meta property="og:description" content="Paste a package file, config or error to see which OpenAI model your app picks, when it stops and what to change.">
+<meta property="og:url" content="https://model-shutdown-check.pages.dev/">
+<meta property="og:image" content="https://model-shutdown-check.pages.dev/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f3f5fa;--card:#fff;--ink:#17203a;--soft:#566080;--line:#d5dbea;--act:#2a45c9;--dead:#ad1f2d;--deadbg:#fdeef0;--soon:#8a4b00;--soonbg:#fff4e0;--ok:#1d6748;--okbg:#e9f6ef;--code:#e9edf7}
 @media (prefers-color-scheme:dark){:root{--bg:#10162a;--card:#19213a;--ink:#e8ecf8;--soft:#a5afcc;--line:#303b5c;--act:#9db0ff;--dead:#ff9aa4;--deadbg:#3a1c28;--soon:#ffc271;--soonbg:#38290f;--ok:#86dcb4;--okbg:#14332a;--code:#28324f}}
@@ -65,6 +72,8 @@ footer{color:var(--soft);font-size:14px;margin-top:56px;padding-bottom:48px}
   <p class="safe">Your text stays in this browser tab. We only count page opens and checks, never what you paste. Still, take out API keys and passwords first.</p>
 </section>
 <div id="out" aria-live="polite"></div>
+
+<p>Already got the error? <a href="/model-has-been-deprecated">What to change in your library when a model "has been deprecated"</a>.</p>
 
 <h2>What the newest releases pick for you</h2>
 <p>This is the chat model each library uses when you name none. Read from the published source code on <!--READ-->. Each model links to the exact line.</p>
@@ -138,11 +147,14 @@ function own() { show(); if (!checked && $('in').value.trim()) { checked = true;
 count('open');
 $('in').addEventListener('input', own);
 $('clear').onclick = () => { $('in').value = ''; show(); $('in').focus(); };
-document.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => { $('in').value = examples[b.dataset.ex]; show(); });
+// phones: the answer sits below the fold, so bring it into view after a check
+const see = () => innerWidth < 700 && $('out').firstChild && $('out').scrollIntoView({ block: 'start', behavior: 'smooth' });
+document.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => { $('in').value = examples[b.dataset.ex]; show(); see(); });
+$('in').addEventListener('paste', () => setTimeout(see, 0));
 $('file').onchange = async e => {
   const f = e.target.files[0]; if (!f) return;
   if (f.size > 2e7) { $('out').replaceChildren(h('section', { className: 'res' }, 'That file is over 20 MB. Paste the part that lists your packages.')); return; }
-  $('in').value = await f.text(); own(); e.target.value = '';
+  $('in').value = await f.text(); own(); see(); e.target.value = '';
 };
 </script>
 </body>
