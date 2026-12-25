@@ -1,4 +1,4 @@
-# Which OpenAI model does my app use?
+# GPT-4o API deprecation date: 14 January 2027. Which OpenAI model does my app use?
 
 If your code never names a model, your library picked one for you. Some of those are already switched off, and `gpt-4o`, `gpt-4o-mini`, `gpt-4.1` and `gpt-4.1-mini` stop in the API on **14 January 2027**.
 
